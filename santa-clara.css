@@ -1213,3 +1213,8 @@ dialog::backdrop{background:#07399b66}
 }
 .contact-photo{height:240px;margin-top:24px;object-position:center 35%}
 .contact-page-layout .location-photo-fachada{margin-bottom:16px}
+
+/* Foto dos donos em "48 anos de história" */
+.sc-owners{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.sc-team-img.sc-owners-img{max-width:400px;aspect-ratio:3/4;object-position:center 30%}
+.sc-owners figcaption{font-size:14px;font-weight:600;color:#44566f;text-align:center}

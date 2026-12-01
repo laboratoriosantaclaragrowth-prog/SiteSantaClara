@@ -27,6 +27,7 @@ PHOTOS = [
     ("IMG_9821.jpg", "laudos-computador", 1200),
     ("IMG_9902.jpg", "coleta-paciente", 1200),
     ("IMG_9945.jpg", "coleta-braco", 1200),
+    ("donos.jpg", "donos-laboratorio-santa-clara", 1200),
 ]
 
 
