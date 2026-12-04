@@ -51,10 +51,16 @@ class InformationalSiteTests(unittest.TestCase):
         business = json.loads((ROOT / 'content/business.json').read_text(encoding='utf-8'))
         for doc in self.documents:
             schema = json.loads(doc.select_one('script[type="application/ld+json"]').string)
-            self.assertEqual(schema['publisher']['address']['addressLocality'], 'Araçuaí')
-            self.assertNotIn('reviewedBy', schema)
+            # A home usa um @graph com o laboratório como nó próprio; as outras páginas citam o laboratório como publisher
+            graph = schema.get('@graph', [schema])
+            lab = next((n for n in graph if str(n.get('@id', '')).endswith('#laboratorio')), None) \
+                or next(n['publisher'] for n in graph if 'publisher' in n and 'address' in n['publisher'])
+            self.assertEqual(lab['address']['addressLocality'], 'Araçuaí')
+            self.assertEqual(lab['address']['postalCode'], '39604-028')
+            for node in graph:
+                self.assertNotIn('reviewedBy', node)
             if not business['address']:
-                self.assertNotIn('streetAddress', schema['publisher']['address'])
+                self.assertNotIn('streetAddress', lab['address'])
                 self.assertFalse(doc.select('iframe'))
             if not business['siteUrl']:
                 self.assertFalse(doc.select('link[rel="canonical"]'))
