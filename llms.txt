@@ -1,14 +1,43 @@
 # Laboratório Santa Clara
 
-> Laboratório de análises clínicas em Araçuaí, Minas Gerais. O site reúne informações sobre exames, preparo, atendimento e coleta domiciliar.
+> Laboratório de análises clínicas em Araçuaí, Minas Gerais, há 48 anos. Faz exames de sangue, urina e fezes, eletrocardiograma e coleta domiciliar. Atendimento pelo WhatsApp (33) 98752-1448.
+
+## Dados do laboratório
+
+- Endereço: Rua Amazonas, 15 - Nova Terra, Araçuaí - MG, CEP 39604-028
+- Telefone e WhatsApp: (33) 98752-1448
+- Horário de atendimento: 06:30 às 16:00 (confirme os dias com a equipe)
+- Atende Araçuaí e cidades vizinhas: Itinga, Coronel Murta, Virgem da Lapa e Francisco Badaró
+- Certificado de Excelência Laboratorial, Categoria Ouro, do Programa Nacional de Controle de Qualidade (PNCQ), conquistado em 2018
+- Instagram: https://www.instagram.com/laboratoriosantaclara/
+- Facebook: https://www.facebook.com/santaclara.laboratorio/
 
 ## Páginas principais
 
-- [Página inicial](https://laboratoriosantaclaramg.com.br/): Informações sobre o laboratório e seus serviços em Araçuaí.
-- [Guia de exames](https://laboratoriosantaclaramg.com.br/exames/): Exames com páginas informativas e orientações de atendimento.
-- [Onde fazer exames em Araçuaí](https://laboratoriosantaclaramg.com.br/exames/aracuai/): Como consultar disponibilidade e planejar a visita.
-- [Coleta domiciliar](https://laboratoriosantaclaramg.com.br/santa-clara-ate-voce/): Como consultar cobertura e disponibilidade para seu endereço.
-- [Contato e localização](https://laboratoriosantaclaramg.com.br/contato/): Canais oficiais de atendimento e informações da unidade.
-- [Blog de exames](https://laboratoriosantaclaramg.com.br/blog/): Orientações sobre preparo, coleta, convênios e resultados.
+- [Página inicial](https://laboratoriosantaclaramg.com.br/): o laboratório, os serviços, a equipe, as dúvidas frequentes e como chegar.
+- [Onde fazer exames em Araçuaí](https://laboratoriosantaclaramg.com.br/exames/aracuai/): endereço, coleta de sangue e como planejar a visita.
+- [Coleta domiciliar](https://laboratoriosantaclaramg.com.br/santa-clara-ate-voce/): coleta de exames em casa em Araçuaí.
+- [Contato e localização](https://laboratoriosantaclaramg.com.br/contato/): WhatsApp, telefone, endereço, mapa e horário.
+- [Guia de exames](https://laboratoriosantaclaramg.com.br/exames/): exames com páginas informativas.
 
-Confirme exames, preparo, horários e cobertura da coleta domiciliar pelos canais de atendimento do laboratório.
+## Exames
+
+- [Hemograma completo](https://laboratoriosantaclaramg.com.br/exames/hemograma/)
+- [Glicemia](https://laboratoriosantaclaramg.com.br/exames/glicemia/)
+- [Colesterol e frações](https://laboratoriosantaclaramg.com.br/exames/colesterol/)
+- [Exame de urina](https://laboratoriosantaclaramg.com.br/exames/exame-de-urina/)
+- [Exame de fezes](https://laboratoriosantaclaramg.com.br/exames/exame-de-fezes/)
+- [Eletrocardiograma (ECG)](https://laboratoriosantaclaramg.com.br/exames/eletrocardiograma/)
+
+## Dúvidas frequentes (blog)
+
+- [Exame de sangue: o que confirmar antes da coleta](https://laboratoriosantaclaramg.com.br/blog/antes-da-coleta/)
+- [Precisa agendar exame de sangue em Araçuaí?](https://laboratoriosantaclaramg.com.br/blog/pedido-de-exames-sem-agendamento/)
+- [Preço de exame de sangue particular em Araçuaí](https://laboratoriosantaclaramg.com.br/blog/preco-exames-particulares-em-aracuai/)
+- [Exames pelo convênio em Araçuaí](https://laboratoriosantaclaramg.com.br/blog/exames-pelo-convenio/)
+- [Exame toxicológico para CNH em Araçuaí](https://laboratoriosantaclaramg.com.br/blog/exame-toxicologico-em-aracuai/)
+- [Resultado de exame: onde ver o laudo](https://laboratoriosantaclaramg.com.br/blog/como-acessar-o-laudo/)
+- [Como chegar ao Laboratório Santa Clara](https://laboratoriosantaclaramg.com.br/blog/como-chegar-ao-laboratorio-santa-clara/)
+- [Todos os artigos](https://laboratoriosantaclaramg.com.br/blog/)
+
+Preparo, disponibilidade dos exames, valores, convênios e cobertura da coleta domiciliar devem ser confirmados com a equipe pelo WhatsApp.
